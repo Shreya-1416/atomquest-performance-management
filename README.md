@@ -4,7 +4,7 @@
 
 ### Frontend
 
-[https://atomquest-performance-management-9g3nxor7k.vercel.app/](https://atomquest-performance-management-9g3nxor7k.vercel.app/)
+[https://atomquest-performance-management-9g3nxor7k.vercel.app/](https://atomquest-performance-management.vercel.app)
 
 ### Backend
 
