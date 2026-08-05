@@ -2,13 +2,7 @@
 
 ## Live Deployment
 
-### Frontend
-
-[https://atomquest-performance-management-9g3nxor7k.vercel.app/](https://atomquest-performance-management.vercel.app)
-
-### Backend
-
-[https://atomquest-performance-management.onrender.com](https://atomquest-performance-management.onrender.com)
+https://atomquest-frontend-0b10.onrender.com
 
 ---
 
